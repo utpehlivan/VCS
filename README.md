@@ -3,7 +3,7 @@
   <h3>Varyant Konfigürasyon Sistemi</h3>
   <p>Bilgisayar bileşenleri ve donanım varyantları için gelişmiş maliyet ve kâr hesaplama otomasyonu.</p>
 
-  ![Sürüm](https://img.shields.io/badge/Sürüm-v2.2.22-blue?style=for-the-badge)
+  ![Sürüm](https://img.shields.io/badge/Sürüm-v2.2.23-blue?style=for-the-badge)
   ![Python](https://img.shields.io/badge/Python-3.x-green?style=for-the-badge&logo=python&logoColor=white)
   ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows&logoColor=white)
   ![Lisans](https://img.shields.io/badge/Lisans-Proprietary-red?style=for-the-badge)
@@ -44,6 +44,7 @@ Uygulama, farklı donanım bileşenlerinin tüm olası kombinasyonlarını otoma
 | 🗄️ **HDD** | 1TB – 20TB arası sabit disk seçenekleri |
 | 🎮 **Ekran Kartı (GPU)** | Dinamik GPU ekleme/silme ile sınırsız GPU desteği |
 | 🖥️ **Notebook Ekran Boyutu** | İnç cinsinden ekran boyutu tanımlama |
+| 🖥️ **Masaüstü Monitör** | Monitör boyutu (inç) ve maliyet girişi ile Excel çıktısına dahil |
 | 🪟 **İşletim Sistemi** | FreeDOS ve Windows (özelleştirilebilir ad) seçenekleri |
 
 > **Not:** Tüm RAM bileşenleri (Normal, Notebook, ECC) iki modda çalışır:
@@ -57,7 +58,7 @@ Uygulama, farklı donanım bileşenlerinin tüm olası kombinasyonlarını otoma
 - **Kartezyen Çarpım:** Tüm bileşen kombinasyonlarının otomatik oluşturulması
 
 ### Excel Çıktısı
-- 📊 **17 sütunlu detaylı konfigürasyon matrisi**
+- 📊 **18 sütunlu detaylı konfigürasyon matrisi**
 - 🎨 **Renk kodlu sütunlar** (maliyet, GK satış, pazaryeri satış)
 - 📌 **Otomatik barkod üretimi** (temel barkod + sıra numarası)
 - 🔒 **Dondurulmuş başlık satırı** ile kolay navigasyon
@@ -105,7 +106,12 @@ Uygulamanın içerisinde dahili bir otomatik güncelleme modülü bulunmaktadır
 
 ## 📝 Değişiklik Günlüğü
 
-### v2.2.22 (Güncel)
+### v2.2.23 (Güncel)
+- 🆕 Masaüstü Monitör bileşeni eklendi (Monitör Boyutu ve Maliyeti giriş alanları)
+- 🆕 Monitör maliyeti toplam maliyet hesaplamasına dahil edildi ve Excel çıktısında ayrı sütun olarak gösteriliyor
+- 🔧 Excel çıktısında konfigürasyon tanımındaki tire " - " ayırıcıları kaldırıldı
+
+### v2.2.22
 - 🚀 Güncelleme mekanizmasındaki sorunlar giderildi. Artık ilk güncellemede sorun yaşanmıyor ve güncelleme sonrası uygulama otomatik yeniden başlatılıyor.
 
 ### v2.2.21
